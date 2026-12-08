@@ -34,9 +34,10 @@
 
 ### Output:
 
+<img width="680" height="590" alt="WhatsApp Image 2026-12-08 at 9 00 52 PM" src="https://github.com/user-attachments/assets/1dc11854-bc67-49c0-bb45-d8cb5502e8cd" />
 
-### Name:
-### Register Number:
+### Name: AARTHIKA S
+### Register Number: 26016011
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
